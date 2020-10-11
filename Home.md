@@ -23,5 +23,5 @@ Ability to see week or month view to see how students feel over time
 
 ## Backend
 • Database for each student to have unique ID
-  • email, user id?
+   • email, user id?
 • Capture date and feeling for each student
